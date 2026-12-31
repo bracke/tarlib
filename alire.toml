@@ -28,4 +28,10 @@ gnat_native = "=15.2.1"
 
 [[actions]]
 type = "test"
-command = ["sh", "-c", "cd bin/tarlib_tests && alr build --development && ./bin/tarlib_tests"]
+directory = "bin/tarlib_tests"
+command = ["alr", "build", "--development"]
+
+[[actions]]
+type = "test"
+directory = "bin/tarlib_tests"
+command = ["./bin/tarlib_tests"]
